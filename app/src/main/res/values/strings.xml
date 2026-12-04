@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SinalPro</string>
+    <string name="notification_channel_monitor_name">Monitoramento de Rede</string>
+    <string name="notification_channel_monitor_desc">Exibe em tempo real a disponibilidade e potência da rede celular.</string>
+    <string name="notification_channel_alert_name">Alertas de Instabilidade e Rede</string>
+    <string name="notification_channel_alert_desc">Notifica imediatamente sobre quedas, instabilidade ou troca automática 4G/3G.</string>
+</resources>

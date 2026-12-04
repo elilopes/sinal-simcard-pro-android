@@ -1,0 +1,6 @@
+{
+  "name": "SinalPro",
+  "description": "Monitoramento em tempo real da operadora celular, potência do sinal, alternância 3G/4G, diagnóstico torre vs aparelho, reconexão automática, logs e distância da torre ERB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
